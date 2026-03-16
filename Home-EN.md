@@ -15,7 +15,7 @@ Transparency is computed accurately: the object is rendered twice (on black and 
 - [[Lighting-Settings-EN]] — lighting settings
 - [[Hierarchy-Panel-EN]] — hierarchy panel
 - [[Auto-Update-EN]] — automatic updates
-- [[Changelog]] — version history
+- [[Changelog-EN]] — version history
 
 ---
 

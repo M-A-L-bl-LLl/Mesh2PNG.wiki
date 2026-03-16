@@ -1,3 +1,5 @@
+🇷🇺 Русский | [🇬🇧 English](Changelog-EN)
+
 # Changelog
 
 ## v1.2.5
